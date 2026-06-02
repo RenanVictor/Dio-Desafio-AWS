@@ -30,4 +30,4 @@
 6. **Configuração de armazenamento** - Foi deixaro 1 volume de 100 Gb sem alteração do tipo
 
 7. **Resumo da instância criada**
-![Resumo da instância](image.png)
+![Resumo da instância](Resumo da instância.png)
